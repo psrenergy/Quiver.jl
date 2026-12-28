@@ -1,34 +1,34 @@
 [[quiver]]
 arch = "x86_64"
-git-tree-sha1 = "1cc887e71026edf65831e428909c8601d8f26f5e"
+git-tree-sha1 = "2615e278af71ee43253fd8543ef327adcc0f1868"
 libc = "glibc"
 os = "linux"
 
     [[quiver.download]]
-    sha256 = "50d8e215ff6e51d7bf6c77f386a8de072d76c3a252271c225580e020d5adc9cc"
-    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.8/quiver-linux-x86_64.tgz"
+    sha256 = "121238bd921fcbcd296ea9482a2d82b62102ac9f9b021259314d5916fd233d65"
+    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.9/quiver-linux-x86_64.tgz"
 [[quiver]]
 arch = "aarch64"
-git-tree-sha1 = "f7249df9f830dab52928b73fa02b26d2c4f72f38"
+git-tree-sha1 = "8fe5fce42adefd1bf010530b31da22851273c515"
 libc = "glibc"
 os = "linux"
 
     [[quiver.download]]
-    sha256 = "4e9735d069ae3ab279f1428ec9342daba8ae6e32bba4b1a0be4e99d5ef8ffc19"
-    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.8/quiver-linux-aarch64.tgz"
+    sha256 = "9baa73a8f356a465d12eb2b8f894e2ade198735a17bb263ab39d67cc643cb5f3"
+    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.9/quiver-linux-aarch64.tgz"
 [[quiver]]
 arch = "aarch64"
-git-tree-sha1 = "870079b5945084804845dbb5702d751a4ab21f3c"
+git-tree-sha1 = "f140f5bfa25751001551f86d660c058a8308ddcc"
 os = "macos"
 
     [[quiver.download]]
-    sha256 = "0194bd6878e5692b2dc7c3a89b4bf0bd1dd60205604c15fbd4b25456b8107c93"
-    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.8/quiver-macos-aarch64.tgz"
+    sha256 = "d411aa64ea1f2c990f5653d4656528b02d2b34b67fd345b14673ff896f0df363"
+    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.9/quiver-macos-aarch64.tgz"
 [[quiver]]
 arch = "x86_64"
-git-tree-sha1 = "debbf9362c6f1c25bd3aca2200778131f03d7c96"
+git-tree-sha1 = "c5d35d1292301158604b29851472550313111bd7"
 os = "windows"
 
     [[quiver.download]]
-    sha256 = "52aa0b2c2fecaaeb0586cabbc06649c594e48d4cb6e0d3a33bc9af491b68601e"
-    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.8/quiver-windows-x86_64.tgz"
+    sha256 = "27f8393c292d5e8094c11841abbb7fb927258aa6133863cb1e3cb6124248bf38"
+    url = "https://julia-artifacts.s3.amazonaws.com/quiver/0.13.9/quiver-windows-x86_64.tgz"
